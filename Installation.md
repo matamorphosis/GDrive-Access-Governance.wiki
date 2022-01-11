@@ -11,6 +11,13 @@ Additionally this tool is recommended for promoting personal security too by all
 
 The application itself allows anyone to use it, but you will have to authenticate to google to be able to run your tasks.
 
+## Obtaining the `credentials.json` File
+1. Follow Google's instructions [here](https://developers.google.com/workspace/guides/create-credentials#oauth-client-id) to create an OAuth 2.0 Client ID, suitable to be used with GDAG.
+
+2. Once created, on the GCP credentials page, underneath "OAuth 2.0 Client IDs", find your newly-created OAuth 2.0 Client ID, then click the down-arrow underneath "Actions".
+
+3. Click "DOWNLOAD JSON" and save the file as `credentials.json`
+
 ## Installation
 1. Ensure you have python3 and python3-pip packages installed.
 2. Clone this repository and navigating to the directory:
