@@ -34,3 +34,9 @@ user@linux:~/Path/to/GDrive-Access-Governance/installation/$ sudo bash ./install
 ~/Path/to/GDrive-Access-Governance/scripts
 ```
 5. If not done already, ensure you have the Google Drive API enabled by navigating to the settings [here](https://console.developers.google.com/apis/api/drive.googleapis.com/overview).
+
+6. If you wish to switch the certificate files, please alter the following section of the `~/Path/to/GDrive-Access-Governance/app/config/config.json` file to point to your certificate pair:
+```console
+6        "certificate_file": "../certs/certificate.crt",
+7        "key_file": "../certs/privateKey.key"
+```
