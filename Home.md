@@ -1,4 +1,4 @@
-[![Github Sponsorship](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/github_sponsor_btn.svg)](https://github.com/sponsors/matamorphosis)
+[![Github Sponsorship](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/github_sponsor_btn.svg)](https://github.com/sponsors/matamorphosis)
 
 # Google Drive Access Governance
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)  
@@ -20,7 +20,7 @@ Please refer to the installation guide, in the installation folder.
 
 ### Dashboard
 The dashboard shows the number of open findings and certified findings as well as the number of email tasks and domain tasks. These are displayed in two separate Pie-Charts accordingly. The difference between open findings and certified findings is explained in the Results section below.
-![Dashboard](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Dashboard.png)
+![Dashboard](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Dashboard.png)
 
 ### Domain Tasks and Email Tasks
 Domain Tasks and Email Tasks are almost identical, where the only difference is a domain task searches for email addresses that fall under a domain name, whereas an email task searches for specifical email addresses.  
@@ -28,28 +28,28 @@ Domain Tasks and Email Tasks are almost identical, where the only difference is 
 In both scenarios you can create, delete, and execute tasks. With the option of narrowing your search down to specific directories within your target Google Drive. Additionally, the option to either certify results or revoke results automatically is available, but should be only used when the user is 100% certain that is the action they want to take. Based on the parameters the tool will find any users that have access to files in your Google Drive that meet the conditions. Auto-Certify will move results immediately into the Certified Results database, which will protect the users against revocation, and being added to the Open Results database if re-discovered. Auto-Revoke will revoke any rights assigned to users who are discovered for both new results and open results.
 
 **Creating a Domain Task**
-![Domain_Task_1](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Domain_Task_1.png)
-![Domain_Task_2](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Domain_Task_2.png)
+![Domain_Task_1](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Domain_Task_1.png)
+![Domain_Task_2](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Domain_Task_2.png)
 
 **Creating an Email Task**
-![Email_Task_1](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Email_Task_1.png)
+![Email_Task_1](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Email_Task_1.png)
 
 **Creating an Email Task within a Specified Directory with Auto-Revoke Enabled**
-![Email_Task_3](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Email_Task_3.png)
+![Email_Task_3](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Email_Task_3.png)
 
 **Creating an Email Task within a Specified Directory**
-![Email_Task_2](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Email_Task_2.png)
-![Email_Task_4](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Email_Task_4.png)
+![Email_Task_2](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Email_Task_2.png)
+![Email_Task_4](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Email_Task_4.png)
 
 ### Results
 There are two kinds of results, open and certified. Initially all discovered results will be open (Except for when either Auto-Certify or Auto-Revoke are turned on), at which point you can choose to either certify or revoke each result manually. Each result represents access a user has to a file. Certifying access moves them into a seperate table in the database, these results can be viewed on the Certified Results page. On the other hand, revoking access removes that email addresses rights to access and edit the file and deletes them from the open results database.
 
 **Open Results**
-![Open_Results_1](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Open_Results_1.png)
-![Open_Results_2](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Open_Results_2.png)
+![Open_Results_1](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Open_Results_1.png)
+![Open_Results_2](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Open_Results_2.png)
 
 **Certified Results**
-![Certified_Result](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Certified_Result.png)
+![Certified_Result](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Certified_Result.png)
 
 ## Script Usage
 There are four options for running this tool:  
@@ -82,18 +82,18 @@ Lastly, there is one additional argument -ps or --pagesize. This argument contro
 
 Below there is an example of the output that can be expected. The names and email addresses have been excluded for privacy purposes.
 
-![Results](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Example_Terminal_Output.png)
+![Results](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Example_Terminal_Output.png)
 
 # List of Current Monthly Sponsors
 [Endure Secure Pty Ltd](https://endsec.com.au/)
 <p align="left">
-  <img width="231" height="72" src="https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Sponsor_Endure_Secure.png">
+  <img width="231" height="72" src="https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Sponsor_Endure_Secure.png">
 </p>
 
 [Tines](https://www.tines.com/?utm_source=oss&utm_medium=sponsorship&utm_campaign=matamorphosis)
 <p align="left">
-  <img width="200" height="72" src="https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/Tines-Sponsorship-Badge-Purple.png">
+  <img width="200" height="72" src="https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Tines-Sponsorship-Badge-Purple.png">
 </p>
 
 ## Become a Sponsor Now!
-[![Github Sponsorship](https://github.com/matamorphosis/GDrive-Access-Governance/blob/master/installation/images/github_sponsor_btn.svg)](https://github.com/sponsors/matamorphosis)
+[![Github Sponsorship](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/github_sponsor_btn.svg)](https://github.com/sponsors/matamorphosis)
