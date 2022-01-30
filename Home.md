@@ -23,7 +23,7 @@ The dashboard shows the number of open findings and certified findings as well a
 ![Dashboard](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Dashboard.png)
 
 ### Domain Tasks and Email Tasks
-Domain Tasks and Email Tasks are almost identical, where the only difference is a domain task searches for email addresses that fall under a domain name, whereas an email task searches for specifical email addresses.  
+Domain Tasks and Email Tasks are almost identical, where the only difference is a domain task searches for email addresses that fall under a domain name, whereas an email task searches for specific email addresses.  
   
 In both scenarios you can create, delete, and execute tasks. With the option of narrowing your search down to specific directories within your target Google Drive. Additionally, the option to either certify results or revoke results automatically is available, but should be only used when the user is 100% certain that is the action they want to take. Based on the parameters the tool will find any users that have access to files in your Google Drive that meet the conditions. Auto-Certify will move results immediately into the Certified Results database, which will protect the users against revocation, and being added to the Open Results database if re-discovered. Auto-Revoke will revoke any rights assigned to users who are discovered for both new results and open results.
 
@@ -42,7 +42,7 @@ In both scenarios you can create, delete, and execute tasks. With the option of 
 ![Email_Task_4](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Email_Task_4.png)
 
 ### Results
-There are two kinds of results, open and certified. Initially all discovered results will be open (Except for when either Auto-Certify or Auto-Revoke are turned on), at which point you can choose to either certify or revoke each result manually. Each result represents access a user has to a file. Certifying access moves them into a seperate table in the database, these results can be viewed on the Certified Results page. On the other hand, revoking access removes that email addresses rights to access and edit the file and deletes them from the open results database.
+There are two kinds of results, open and certified. Initially all discovered results will be open (Except for when either Auto-Certify or Auto-Revoke are turned on), at which point you can choose to either certify or revoke each result manually. Each result represents access a user has to a file. Certifying access moves them into a separate table in the database, these results can be viewed on the Certified Results page. On the other hand, revoking access removes that email addresses rights to access and edit the file and deletes them from the open results database.
 
 **Open Results**
 ![Open_Results_1](https://github.com/matamorphosis/GDrive-Access-Governance/blob/main/installation/images/Open_Results_1.png)
@@ -54,27 +54,27 @@ There are two kinds of results, open and certified. Initially all discovered res
 ## Script Usage
 There are four options for running this tool:  
 1. Permitted Email Addresses - a text file containing email addresses that are safe. (Will report any files that can be accessed by email addresses that are not in the file.)
-```
+```console
 user@linux:~$ python3 Google_Drive_Governance.py -pe allowed_emails.txt
 ```
 2. Non-Permitted Email Addresses - a text file containing email addresses that are safe. (Will report any files that can be accessed by email addresses that are in the file.)
-```
+```console
 user@linux:~$ python3 Google_Drive_Governance.py -ne risky_emails.txt
 ```
 3. Permitted Domains - a text file containing domains that are safe. (Will report any files that can be accessed by email addresses that do not belong to the domain names in the file.)
-```
+```console
 user@linux:~$ python3 Google_Drive_Governance.py -pe allowed_domains.txt
 ```
 4. Non-Permitted Domains - a text file containing domains that are safe. (Will report any files that can be accessed by email addresses that belong to the domain names in the file.)
-```
+```console
 user@linux:~$ python3 Google_Drive_Governance.py -ne risky_domains.txt
 ```
 5. Excluded Directories - a text file containing directories, or parents in the language of the GSuite API, that the search should omit from searching. 
-```
+```console
 user@linux:~$ python3 Google_Drive_Governance.py -pe allowed_domains.txt -ed directories_to_exclude.txt
 ```
 6. Included Directories - a text file containing directories, or parents in the language of the GSuite API, that the search should restrict its searching to. 
-```
+```console
 user@linux:~$ python3 Google_Drive_Governance.py -pe allowed_domains.txt -id directories_to_include.txt
 ```
 
