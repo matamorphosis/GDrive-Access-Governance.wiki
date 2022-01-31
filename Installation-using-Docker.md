@@ -20,7 +20,7 @@ user@linux:~$ docker pull ghcr.io/matamorphosis/gdag:latest
 
 2. As the package is pre-built, bring up the container using the `docker run` command.
 ```console
-user@linux:~$ docker run -p 5000:5000 ghcr.io/matamorphosis/gdag:latest
+user@linux:~$ docker run -p 8080:8080 -p 8000:8000 ghcr.io/matamorphosis/gdag:latest
 ```
 
 3. Find your docker container's IP address through using either the `ifconfig` or `ipconfig` command. Then navigate to https://<DOCKER-IP-HERE>:5000, accept the certificate (if using self-signed), and log in with the user `admin` and the password provided to you in the previous step.
