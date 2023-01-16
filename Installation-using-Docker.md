@@ -15,7 +15,7 @@
 ## Option 1: Using the docker-compose.yml file included in this repository
 1. If not done already, navigate to the Docker Installation directory
 ```console
-user@linux:~$ cd GDAG/installation/docker
+user@linux:~$ cd GDAG
 ```
 
 2. Bring up container using the following commands.
