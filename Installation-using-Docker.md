@@ -20,7 +20,6 @@ user@linux:~$ cd GDAG
 
 2. Bring up container using the following commands.
 ```console
-user@linux:/<PATH-TO-GDAG>$ docker-compose build
 user@linux:/<PATH-TO-GDAG>$ docker-compose up
 ```
 
